@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-cream-canvas: #FAF5EF;
+  --color-cream-surface: #FDF9F3;
+  --color-cream-muted: #F3ECE2;
+  --color-cocoa-deep: #3B2314;
+  --color-cocoa-dark: #2C1810;
+  --color-cocoa-milk: #5C3826;
+  --color-cocoa-muted: #6E5649;
+  --color-blush-pink: #F3D5DE;
+  --color-blush-soft: #F9EAEF;
+  --color-caramel-beige: #D8A47F;
+  --color-caramel-honey: #B8621B;
+  --color-whatsapp: #1DA851;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #FAF5EF;
+    color: #3B2314;
+  }
+
+  h1, h2, h3, .font-serif {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.shadow-warm-sm {
+  box-shadow: 0 4px 16px -2px rgba(59, 35, 20, 0.06), 0 1px 3px 0 rgba(59, 35, 20, 0.04);
+}
+
+.shadow-warm-md {
+  box-shadow: 0 12px 28px -4px rgba(59, 35, 20, 0.10), 0 4px 8px -2px rgba(59, 35, 20, 0.05);
+}
+
+.shadow-warm-lg {
+  box-shadow: 0 20px 38px -6px rgba(59, 35, 20, 0.16), 0 8px 16px -4px rgba(59, 35, 20, 0.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

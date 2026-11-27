@@ -1,0 +1,6 @@
+{
+  "name": "Sweet Bliss",
+  "description": "Sweet Bliss — Artisanal homemade brownies, handmade chocolates, dessert cups, mini cheesecakes, and custom gift boxes in Dhaka, Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
